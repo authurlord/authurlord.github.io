@@ -19,6 +19,18 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 
 
 
+### 2027
+<ul>
+  <li>
+    <p>
+      <b>Mengyi Yan</b>, Dejun Chen, Weilong Ren*, Yutong Ye, Haoyi Zhou, Xiuzhen Cheng, <br />
+      <em>DynaGraph: Holistic Optimization for Latency-Critical GraphRAG Serving via Bidirectional Feedback,</em> <br />
+      The 2027 ACM SIGMOD International Conference on Management of Data (SIGMOD 2027, CCF-A)
+      <a href="https://anonymous.4open.science/r/DynaGraph-Releasee-0496">[Code]</a>
+    </p>
+  </li>
+</ul>
+
 ### 2026
 <ul>
   <li>
@@ -26,6 +38,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
       <b>Mengyi Yan</b>, Zhinian Ma, Yue Wang, Yaoshu Wang, Xiaoke Zhu, Zizhe Wang, Haoyi Zhou, Zhumin Chen, <br />
       <em>When the Bottleneck Shifts: Diagnosing and Closing Information Gaps in Interactive Text-to-SQL,</em> <br />
       The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Main Conference, CCF-B)
+      <a href="https://github.com/authurlord/PASCAL_Release">[Code]</a>
     </p>
   </li>
 </ul>

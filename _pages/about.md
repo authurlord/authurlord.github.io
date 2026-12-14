@@ -15,11 +15,11 @@ redirect_from:
     }
 </style>
 
-I am **Mengyi Yan**, an Assistant Professor and master's supervisor at the [School of Artificial Intelligence, Shandong University](https://www.ai.sdu.edu.cn/). I am a member of Shandong University’s [General Artificial Intelligence Lab](https://gail.sdu.edu.cn/en/index.htm) and hold a joint appointment as a graduate supervisor at the [Shandong Academy of Artificial Intelligence](https://www.ai.sdu.edu.cn/info/1088/1520.htm).
+I am **Mengyi Yan**, an Assistant Professor and master’s supervisor at the [School of Artificial Intelligence](https://www.ai.sdu.edu.cn/) and a member of the [General Artificial Intelligence Lab](https://gail.sdu.edu.cn/en/index.htm) at Shandong University. I also hold a joint appointment as a graduate supervisor at the [Shandong Academy of Artificial Intelligence](https://www.ai.sdu.edu.cn/info/1088/1520.htm).
 
-I received my Ph.D. from the [School of Computer Science and Engineering](https://scse.buaa.edu.cn/) at Beihang University in June 2025, advised by [Prof. Jianxin Li](https://scse.buaa.edu.cn/info/1546/10597.htm). I earned my B.Sc. from Beihang's [School of Mathematical Sciences](https://math.buaa.edu.cn/) in 2017. During my Ph.D., I was a research intern at the [Shenzhen Institute of Computing Sciences](https://en.sics.ac.cn).
+I received my B.Sc. from the [School of Mathematical Sciences](https://math.buaa.edu.cn/) in 2017 and my Ph.D. from the [School of Computer Science and Engineering](https://scse.buaa.edu.cn/) in June 2025, both at Beihang University. [Prof. Jianxin Li](https://scse.buaa.edu.cn/info/1546/10597.htm) supervised my doctoral research. During my Ph.D., I also interned at the [Shenzhen Institute of Computing Sciences](https://en.sics.ac.cn).
 
-My research interests include **data valuation and LLM post-training**, **data agents and question answering over structured data**, and **data quality and entity resolution**.
+My research spans data management and machine learning, with a focus on how data quality and selection shape learning, reasoning, and decision-making in language models and data agents.
 
 <div class="student-intake">
   <strong>2027 master’s admissions</strong> · I expect to supervise <strong>1–2 new master’s students</strong> in 2027, subject to the school’s final allocation. If you are interested in the topics below, <a href="mailto:yanmy@sdu.edu.cn">email me</a> about a question you would like to study or a project you have worked on.
@@ -30,19 +30,25 @@ My research interests include **data valuation and LLM post-training**, **data a
 
 ### Data Valuation and LLM Post-Training
 
-I study training data attribution and selection for large language models. I develop efficient methods that use influence functions to estimate how individual training examples affect performance across tasks. I currently study how data value changes during supervised fine-tuning and on-policy distillation, and how to adapt sampling and data mixtures to improve target skills while retaining prior capabilities.
+The value of training data depends on the task and on what a model has already learned. My research explores how data attribution can guide the choice and mix of examples during post-training. The aim is to help models learn new skills without losing existing ones.
 
 <p class="research-refs" markdown="span"><span>[StructInf](https://doi.org/10.1145/3770855.3817953) (KDD 2026)</span><span>[MELD](https://doi.org/10.1145/3637528.3671873) (KDD 2024)</span><span>MELD-DS (accepted by TKDE)</span></p>
 
-### Data Agents and Question Answering over Structured Data
+### Data Agents
 
-My work spans table question answering, interactive text-to-SQL, and multi-hop reasoning over knowledge graphs. I study how agents interpret tables, select reasoning operators, identify missing information, and gather evidence across sources. I use execution feedback to verify and refine queries. I also investigate how to coordinate retrieval and inference to reduce latency under concurrent workloads.
+This work studies how data agents make decisions with incomplete information. Key interests include how agents seek evidence, adapt their plans, and make their conclusions traceable to the underlying data.
 
-<p class="research-refs" markdown="span"><span>[PASCAL](https://aclanthology.org/2026.emnlp-main.465/) (EMNLP 2026)</span><span>[SPARQ](https://doi.org/10.1109/ICDE65706.2026.00199) (ICDE 2026)</span><span>[DynaGraph](https://doi.org/10.1145/3856329) (SIGMOD 2027)</span><span>[RAFL](https://doi.org/10.1007/978-981-97-5779-4_23) (DASFAA 2024)</span></p>
+<p class="research-refs" markdown="span"><span>[PASCAL](https://aclanthology.org/2026.emnlp-main.465/) (EMNLP 2026)</span></p>
+
+### Question Answering over Structured Data
+
+This research links natural language questions to the semantics of tables, relational databases, and knowledge graphs. A central goal is to combine retrieval and reasoning to answer complex questions accurately at lower computational cost.
+
+<p class="research-refs" markdown="span"><span>[SPARQ](https://doi.org/10.1109/ICDE65706.2026.00199) (ICDE 2026)</span><span>[DynaGraph](https://doi.org/10.1145/3856329) (SIGMOD 2027)</span><span>[RAFL](https://doi.org/10.1007/978-981-97-5779-4_23) (DASFAA 2024)</span></p>
 
 ### Data Quality and Entity Resolution
 
-I develop methods for matching entities and splitting records that conflate distinct entities. I use knowledge graphs and text to enrich entity attributes, and domain adaptation and weak supervision to reduce labeling costs. I combine graph learning with language models to generate interpretable data cleaning rules.
+My research on data quality centers on building a consistent view of real-world entities across heterogeneous data sources. It brings together entity resolution, data cleaning, and enrichment to reconcile incomplete or conflicting records.
 
 <p class="research-refs" markdown="span"><span>[GIDCL](https://doi.org/10.1145/3698811) (SIGMOD 2025)</span><span>[PUER](https://aclanthology.org/2025.findings-emnlp.1336/) (EMNLP 2025 Findings)</span><span>[FUSER](https://doi.org/10.1007/s11704-025-41143-4) (FCS 2025)</span><span>[Tuple Splitting](https://doi.org/10.1145/3626763) (SIGMOD 2024)</span><span>[Relation Enrichment](https://doi.org/10.14778/3681954.3681987) (VLDB 2024)</span><span>[UDAEB](/files/Conference/UEADB_BigData.pdf) (IEEE Big Data 2024)</span></p>
 

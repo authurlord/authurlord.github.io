@@ -1,7 +1,7 @@
 ---
 permalink: /zh/
 title: "个人简介"
-excerpt: "晏梦懿，山东大学人工智能学院。研究数据价值度量与大模型后训练、结构化数据问答与数据智能体、数据质量与实体解析。"
+excerpt: "晏梦懿，山东大学人工智能学院。研究数据价值度量与大模型后训练、数据智能体、结构化数据问答、数据质量与实体解析。"
 author_profile: true
 lang: zh
 ---
@@ -16,7 +16,7 @@ lang: zh
 
 2025 年 6 月在[北京航空航天大学计算机学院](https://scse.buaa.edu.cn/)获得博士学位，师从[李建欣教授](https://scse.buaa.edu.cn/info/1546/10597.htm)。2017 年在[北京航空航天大学数学科学学院](https://math.buaa.edu.cn/)获得理学学士学位。博士期间曾在[深圳计算科学研究院](https://en.sics.ac.cn)担任研究实习生。
 
-主要研究方向包括**数据价值度量与大模型后训练**、**结构化数据问答与数据智能体**、**数据质量与实体解析**。
+研究方向为数据管理与机器学习，关注数据质量与数据选择对大模型学习、推理和智能体决策的影响。
 
 <div class="student-intake">
   <strong>2027 级硕士生招生</strong> · 预计招收 <strong>1–2 名</strong>硕士生，最终名额以学院安排为准。欢迎对以下方向感兴趣的同学<a href="mailto:yanmy@sdu.edu.cn">来信交流</a>，简单介绍你想研究的问题或做过的项目。
@@ -27,19 +27,25 @@ lang: zh
 
 ### 数据价值度量与大模型后训练
 
-重点研究训练数据的高效归因方法，利用影响函数估计训练样本对不同任务的贡献。近期工作聚焦监督微调与同策略蒸馏，分析数据价值如何随模型状态变化，并据此动态选择样本、调整多源数据配比，在提高目标任务性能的同时减少模型对已有知识的遗忘。
+训练数据的价值取决于目标任务和模型当前的能力。研究重点是将数据归因与大模型后训练相结合，根据模型的学习进程动态选择训练样本、调整数据配比，兼顾新能力的学习与已有能力的保持。
 
 <p class="research-refs" markdown="span"><span>[StructInf](https://doi.org/10.1145/3770855.3817953) (KDD 2026)</span><span>[MELD](https://doi.org/10.1145/3637528.3671873) (KDD 2024)</span><span>MELD-DS (TKDE 已录用)</span></p>
 
-### 结构化数据问答与数据智能体
+### 数据智能体
 
-这一方向涵盖表格问答、交互式 Text-to-SQL 和基于知识图谱的多跳问答。重点研究智能体如何理解表格语义、选择推理算子、识别信息缺口，从异构数据源获取证据，并利用执行反馈修正查询。系统层面的研究聚焦检索与推理的协同调度，以降低高并发场景下的问答延迟。
+研究数据智能体在信息不完备条件下的自主决策，重点关注智能体如何主动获取证据、动态调整分析计划，并建立分析结论与原始数据之间可追溯的联系。
 
-<p class="research-refs" markdown="span"><span>[PASCAL](https://aclanthology.org/2026.emnlp-main.465/) (EMNLP 2026)</span><span>[SPARQ](https://doi.org/10.1109/ICDE65706.2026.00199) (ICDE 2026)</span><span>[DynaGraph](https://doi.org/10.1145/3856329) (SIGMOD 2027)</span><span>[RAFL](https://doi.org/10.1007/978-981-97-5779-4_23) (DASFAA 2024)</span></p>
+<p class="research-refs" markdown="span"><span>[PASCAL](https://aclanthology.org/2026.emnlp-main.465/) (EMNLP 2026)</span></p>
+
+### 结构化数据问答
+
+面向表格、关系数据库和知识图谱，研究自然语言问题与数据结构之间的语义关联。重点关注检索与推理的协同优化，在提高复杂问答准确性的同时降低计算成本。
+
+<p class="research-refs" markdown="span"><span>[SPARQ](https://doi.org/10.1109/ICDE65706.2026.00199) (ICDE 2026)</span><span>[DynaGraph](https://doi.org/10.1145/3856329) (SIGMOD 2027)</span><span>[RAFL](https://doi.org/10.1007/978-981-97-5779-4_23) (DASFAA 2024)</span></p>
 
 ### 数据质量与实体解析
 
-在实体解析方面，从知识图谱和文本中提取补充信息，以提高实体匹配的准确性，并采用领域自适应和弱监督学习方法降低人工标注成本。在数据清洗方面，重点研究如何拆分错误合并的记录，以及如何结合图学习与大语言模型生成可解释的清洗规则。
+研究多源数据融合中的实体一致性问题，结合实体解析、数据清洗与关系增强，使不同来源的记录在信息缺失或相互冲突的情况下仍能准确、一致地描述同一实体。
 
 <p class="research-refs" markdown="span"><span>[GIDCL](https://doi.org/10.1145/3698811) (SIGMOD 2025)</span><span>[PUER](https://aclanthology.org/2025.findings-emnlp.1336/) (EMNLP 2025 Findings)</span><span>[FUSER](https://doi.org/10.1007/s11704-025-41143-4) (FCS 2025)</span><span>[元组拆分](https://doi.org/10.1145/3626763) (SIGMOD 2024)</span><span>[关系增强](https://doi.org/10.14778/3681954.3681987) (VLDB 2024)</span><span>[UDAEB](/files/Conference/UEADB_BigData.pdf) (IEEE Big Data 2024)</span></p>
 

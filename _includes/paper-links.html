@@ -3,3 +3,7 @@
 {% if item.pdf %}<a href="{{ item.pdf }}">[PDF]</a>{% endif %}
 {% if item.code %}<a href="{{ item.code }}">[{% if page.lang == 'zh' %}代码{% else %}Code{% endif %}]</a>{% endif %}
 {% if item.demo %}<a href="{{ item.demo }}">[{% if page.lang == 'zh' %}在线演示{% else %}Online Demo{% endif %}]</a>{% endif %}
+{% unless include.compact %}
+{% if item.slides %}<a href="{{ item.slides }}">[{% if page.lang == 'zh' %}报告幻灯片{% else %}Slides{% endif %}]</a>{% endif %}
+{% if item.poster %}<a href="{{ item.poster }}">[{% if page.lang == 'zh' %}海报{% else %}Poster{% endif %}]</a>{% endif %}
+{% endunless %}

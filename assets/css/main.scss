@@ -78,3 +78,30 @@
     font-size: 0.93em;
   }
 }
+
+#research, #demos, #talks {
+  scroll-margin-top: 6rem;
+}
+
+.student-intake {
+  margin: 1.3em 0 1.6em;
+  padding: 0.75em 1em;
+  border-left: 0.22em solid #198754;
+  background: rgba(25, 135, 84, 0.08);
+  line-height: 1.6;
+}
+
+.talk-materials li {
+  margin-bottom: 0.5em;
+}
+
+.page__content .research-refs {
+  font-size: 0.9em;
+  line-height: 1.65;
+  margin-top: -0.45em;
+
+  span {
+    display: inline-block;
+    margin-right: 1em;
+  }
+}

@@ -80,7 +80,7 @@ large language model for few-shot entity resolution,</em> <br />
       Yaoshu Wang, <b>Mengyi Yan*</b>, Wei Wang <br />
       <em>PUER: Boosting Few-shot Positive-Unlabeled Entity Resolution with
 Reinforcement Learning,</em> <br />
-      EMNLP 2025(Finding Paper, CCF-B)
+      Findings of the Association for Computational Linguistics: EMNLP 2025
       <a href="https://authurlord.github.io/files/Conference/PUER_EMNLP_Camera_Ready.pdf">[Paper]</a>
       <a href="https://authurlord.github.io/files/Conference/PUER_Supp.pdf">[Supplementary]</a>
       <a href="https://github.com/authurlord/PUER">[Code]</a>
@@ -96,7 +96,7 @@ Reinforcement Learning,</em> <br />
       <em>Enriching Relations with Additional Attributes for ER,</em> <br />
       The 50th International Conference on Very Large Data Bases (VLDB 2024, CCF-A)
       <a href="https://authurlord.github.io/files/Conference/ENRICH-VLDB24.pdf">[Paper]</a>
-      <a href="https://authurlord.github.io/files/Conference/ENRICH-Full.pdf">[Full Version]</a>
+      <a href="https://authurlord.github.io/files/Conference/Enrich_Full.pdf">[Full Version]</a>
       <a href="https://github.com/SICS-Fundamental-Research-Center/Enrichment">[Code]</a>
     </p>
   </li>
@@ -159,10 +159,11 @@ Reinforcement Learning,</em> <br />
 <ul>
   <li>
     <p>
-      Haoyi Zhou, Jianxin Li*, Shanghang Ji, Shuai Zhang, <b>Mengyi Yan</b>, Hui Xiong, <br />
+      Haoyi Zhou, Jianxin Li*, Shanghang Zhang, Shuai Zhang, <b>Mengyi Yan</b>, Hui Xiong, <br />
       <em>Expanding the Prediction Capacity in Long Sequence Time-Series Forecasting,</em><br />
       Artificial Intelligence Journal(IF=4.6, CCF-A, the extension journal version of AAAI'21 Best Paper Informer)
-      <a href="https://authurlord.github.io/files/Journal/Informer-AIJ.pdf">[Paper]</a>
+      <a href="https://doi.org/10.1016/j.artint.2023.103886">[Paper]</a>
+      <a href="https://authurlord.github.io/files/Journal/Informer-AIJ.pdf">[PDF]</a>
     </p>
   </li>
 </ul>

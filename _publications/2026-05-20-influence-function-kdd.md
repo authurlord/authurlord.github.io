@@ -12,6 +12,7 @@ paper: "https://doi.org/10.1145/3770855.3817953"
 pdf: "/files/Conference/StructInf_KDD26.pdf"
 code: "https://github.com/authurlord/StructInf-Release"
 rank: "CCF-A"
+poster: "/files/Poster/StructInf_KDD26.pdf"
 ---
 
 {{ page.authors | escape }}

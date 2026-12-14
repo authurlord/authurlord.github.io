@@ -13,6 +13,7 @@ pdf: "https://aclanthology.org/2026.emnlp-main.465.pdf"
 code: "https://github.com/authurlord/PASCAL_Release"
 demo: "https://authurlord.github.io/PASCAL_Release/"
 rank: "CCF-B"
+slides: "/files/Poster/PASCAL_EMNLP26.pdf"
 ---
 
 {{ page.authors | escape }}

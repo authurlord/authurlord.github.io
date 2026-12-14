@@ -1,0 +1,7 @@
+{% assign pascal = site.publications | where: "paper_key", "pascal" | first %}
+{% assign structinf = site.publications | where: "paper_key", "structinf" | first %}
+<ul class="talk-materials">
+  <li><strong>EMNLP 2026</strong> · <a href="{{ pascal.slides }}">PASCAL — {% if page.lang == 'zh' %}交互式 Text-to-SQL 中的信息缺口（幻灯片）{% else %}Information Gaps in Interactive Text-to-SQL (slides){% endif %}</a></li>
+  <li><strong>KDD 2026</strong> · <a href="{{ structinf.poster }}">StructInf — {% if page.lang == 'zh' %}大语言模型的高效影响函数估计（海报）{% else %}Efficient Influence Estimation for LLMs (poster){% endif %}</a></li>
+  <li><strong>KDD 2024</strong> · <a href="/files/Poster/MELD_Slide.pdf">MELD — {% if page.lang == 'zh' %}低资源数据预处理（幻灯片）{% else %}Low-Resource Data Preprocessing (slides){% endif %}</a> · {% if page.lang == "zh" %}西班牙巴塞罗那{% else %}Barcelona, Spain{% endif %}</li>
+</ul>

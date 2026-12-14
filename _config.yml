@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Mengyi Yan 晏梦懿"
   pronouns         : # example: "she/her"  
-  bio              : "Assistant Professor, School of Artificial Intelligence, Shandong University"
+  bio              : "Assistant Professor and Master’s Supervisor, School of Artificial Intelligence, Shandong University"
   location         : "Jinan, Shandong, China"
   employer         : "Shandong University"
   uri              : # URL
@@ -35,9 +35,10 @@ author:
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=U8IyIeAAAAAJ&hl=zh-CN"
+  dblp             : "https://dblp.org/pid/210/2267.html"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "http://orcid.org/0009-0002-8249-9695"
+  orcid            : "https://orcid.org/0009-0002-8249-9695"
   semantic         : # URL
   pubmed           : 
   researchgate     : # URL
@@ -78,7 +79,9 @@ author:
   youtube          : # Username
   zhihu            : # Username
 
-# Publication Category - The following the list of publication categories and their headings
+# Hide the empty blog feed.
+atom_feed:
+  hide: true
 include:
   - .htaccess
   - _pages
@@ -87,6 +90,40 @@ exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
   - _pages/publications.html  # Legacy template also targets /publications/
+  # Keep old documents and Academic Pages examples out of the deployed site.
+  - _pages/cv.md
+  - files/Mengyi_Yan_CV_EN.pdf
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - _pages/terms.md
+  - _portfolio/portfolio-1.md
+  - _portfolio/portfolio-2.html
+  - "_posts/*-blog-post-*.md"
+  - _posts/2199-01-01-future-post.md
+  - "_publications/*-paper-title-number-*.md"
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - _talks/2012-03-01-talk-1.md
+  - _talks/2013-03-01-tutorial-1.md
+  - _talks/2014-02-01-talk-2.md
+  - _talks/2014-03-01-talk-3.md
+  - "files/paper?.pdf"
+  - "files/slides?.pdf"
+  - files/bibtex1.bib
+  - talkmap
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - talkmap.py
+  - markdown_generator
+  - scripts
+  - CONTRIBUTING.md
+  - Dockerfile
+  - docker-compose.yaml
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache
@@ -217,11 +254,11 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
-gems:
+plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist

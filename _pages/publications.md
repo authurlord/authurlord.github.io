@@ -4,9 +4,6 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
-<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
     :root {
       font-size: 16px; /* 默认16px，改为18px（所有rem单位会按比例缩放） */
@@ -16,41 +13,18 @@ author_profile: true
 \* means corresponding author, + indicates that author names or major contributors are listed in alphabetical order.
 You can also find my articles on <u><a href="https://scholar.google.com/citations?user=U8IyIeAAAAAJ&hl=en">my Google Scholar profile</a>.</u>
 
-
-
-
 ### 2027
+
 <ul>
-  <li>
-    <p>
-      <b>Mengyi Yan</b>, Dejun Chen, Weilong Ren*, Yutong Ye, Haoyi Zhou, Xiuzhen Cheng, <br />
-      <em>DynaGraph: Holistic Optimization for Latency-Critical GraphRAG Serving via Bidirectional Feedback,</em> <br />
-      The 2027 ACM SIGMOD International Conference on Management of Data (SIGMOD 2027, CCF-A)
-      <a href="https://anonymous.4open.science/r/DynaGraph-Releasee-0496">[Code]</a>
-    </p>
-  </li>
+  <li>{% include paper-entry.html key="dynagraph" full=true %}</li>
 </ul>
 
 ### 2026
-<ul>
-  <li>
-    <p>
-      <b>Mengyi Yan</b>, Zhinian Ma, Yue Wang, Yaoshu Wang, Xiaoke Zhu, Zizhe Wang, Haoyi Zhou, Zhumin Chen, <br />
-      <em>When the Bottleneck Shifts: Diagnosing and Closing Information Gaps in Interactive Text-to-SQL,</em> <br />
-      The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 Main Conference, CCF-B)
-      <a href="https://github.com/authurlord/PASCAL_Release">[Code]</a>
-    </p>
-  </li>
-</ul>
 
 <ul>
-  <li>
-    <p>
-      <b>Mengyi Yan</b>, Yaoshu Wang, Guangyi Zhang, Kehan Pang, Haoyi Zhou*, <br />
-      <em>Accelerating Influence Function Estimation for Large Language Models: A Practical Design,</em> <br />
-      The 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026, CCF-A)
-    </p>
-  </li>
+  <li>{% include paper-entry.html key="meld-ds" full=true %}</li>
+  <li>{% include paper-entry.html key="pascal" full=true %}</li>
+  <li>{% include paper-entry.html key="structinf" full=true %}</li>
 </ul>
 
 <ul>
@@ -63,6 +37,13 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
       <a href="https://github.com/authurlord/SPARQ">[Code]</a>
     </p>
   </li>
+</ul>
+
+#### Preprints and Technical Reports
+
+<ul>
+  <li>{% include paper-entry.html key="capture" full=true %}</li>
+  <li>{% include paper-entry.html key="live" full=true %}</li>
 </ul>
 
 ### 2025

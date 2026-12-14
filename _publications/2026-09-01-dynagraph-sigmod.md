@@ -1,14 +1,20 @@
 ---
 title: "DynaGraph: Holistic Optimization for Latency-Critical GraphRAG Serving via Bidirectional Feedback"
-collection: publications
-category: conferences
-permalink: /publication/2026-09-01-dynagraph-sigmod
-excerpt: 'A unified GraphRAG serving framework that coordinates retrieval, adaptive evidence aggregation, and SLO-aware scheduling through bidirectional feedback.'
+collection: "publications"
+category: "conferences"
+permalink: "/publication/2026-09-01-dynagraph-sigmod"
+excerpt: "DynaGraph uses graph topology and real-time serving load to coordinate retrieval and scheduling for GraphRAG queries."
 date: 2026-09-01
-venue: 'SIGMOD 2027'
-citation: 'Mengyi Yan, Dejun Chen, Weilong Ren*, Yutong Ye, Haoyi Zhou, Xiuzhen Cheng. (2027). &quot;DynaGraph: Holistic Optimization for Latency-Critical GraphRAG Serving via Bidirectional Feedback.&quot; <i>SIGMOD</i>.'
+venue: "Proceedings of the ACM on Management of Data (PACMMOD), 4(6), Article 334 (SIGMOD 2027)"
+paper_key: "dynagraph"
+authors: "Mengyi Yan, Dejun Chen, Weilong Ren*, Yutong Ye, Haoyi Zhou, Xiuzhen Cheng"
+paper: "https://doi.org/10.1145/3856329"
+code: "https://github.com/authurlord/DynaGraph-Releasee"
+rank: "CCF-A"
 ---
 
-[Code](https://anonymous.4open.science/r/DynaGraph-Releasee-0496)
+{{ page.authors | escape }}
 
-Paper link will be added after release.
+{{ page.excerpt }}
+
+{% include paper-links.html paper=page %}

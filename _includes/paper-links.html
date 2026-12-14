@@ -1,0 +1,5 @@
+{% assign item = include.paper %}
+{% if item.paper %}<a href="{{ item.paper }}">[{% if item.category == 'preprints' %}arXiv{% elsif page.lang == 'zh' %}论文{% else %}Paper{% endif %}]</a>{% endif %}
+{% if item.pdf %}<a href="{{ item.pdf }}">[PDF]</a>{% endif %}
+{% if item.code %}<a href="{{ item.code }}">[{% if page.lang == 'zh' %}代码{% else %}Code{% endif %}]</a>{% endif %}
+{% if item.demo %}<a href="{{ item.demo }}">[{% if page.lang == 'zh' %}在线演示{% else %}Online Demo{% endif %}]</a>{% endif %}

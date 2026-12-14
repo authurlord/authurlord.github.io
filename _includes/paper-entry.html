@@ -1,0 +1,10 @@
+{% assign pub = site.publications | where: "paper_key", include.key | first %}
+{% assign publication_year = pub.date | date: '%Y' %}
+<p>
+  {{ pub.authors | escape | replace: 'Mengyi Yan', '<strong>Mengyi Yan</strong>' }}.
+  {% if include.full %}<br>{% endif %}
+  {{ pub.title | escape }}.
+  {% if include.full %}<br>{% endif %}
+  <em>{{ pub.venue }}</em>{% if pub.publication_status == 'Accepted by' %}, {% if page.lang == 'zh' %}已录用{% else %}accepted{% endif %}{% endif %}{% unless pub.venue contains publication_year %}, {{ publication_year }}{% endunless %}{% if include.full and pub.rank %} ({{ pub.rank }}){% endif %}.
+  {% include paper-links.html paper=pub %}
+</p>

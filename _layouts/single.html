@@ -36,6 +36,11 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.publication_status %}
+          <p>{{ page.publication_status }} <i>{{ page.venue }}</i>, {{ page.date | date: "%Y" }}</p>
+        {% elsif page.paper_key and page.venue %}
+          {% assign publication_year = page.date | date: '%Y' %}
+          <p>Published in <i>{{ page.venue }}</i>{% unless page.venue contains publication_year %}, {{ publication_year }}{% endunless %}</p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

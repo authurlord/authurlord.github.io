@@ -12,10 +12,10 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Mengyi Yan"
 title_separator          : "-"
 name                     : &name "Mengyi Yan"
-description              : &description "Assistant Professor at School of Artificial Intelligence, Shandong University"
+description              : &description "Assistant Professor, School of Artificial Intelligence, Shandong University"
 url                      : https://authurlord.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "authurlord.github.io"
+repository               : "authurlord/authurlord.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Mengyi Yan 晏梦懿"
   pronouns         : # example: "she/her"  
-  bio              : "Assistant Professor at School of Artificial Intelligence, Shandong University"
+  bio              : "Assistant Professor, School of Artificial Intelligence, Shandong University"
   location         : "Jinan, Shandong, China"
   employer         : "Shandong University"
   uri              : # URL
@@ -86,6 +86,7 @@ include:
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
+  - _pages/publications.html  # Legacy template also targets /publications/
   - .asset-cache
   - .bundle
   - .jekyll-assets-cache

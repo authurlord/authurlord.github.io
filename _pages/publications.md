@@ -42,6 +42,7 @@ You can also find my articles on <u><a href="https://scholar.google.com/citation
 #### Preprints and Technical Reports
 
 <ul>
+  <li>{% include paper-entry.html key="como-wm" full=true %}</li>
   <li>{% include paper-entry.html key="capture" full=true %}</li>
   <li>{% include paper-entry.html key="live" full=true %}</li>
 </ul>

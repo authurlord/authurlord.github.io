@@ -1,7 +1,7 @@
 ---
 permalink: /zh/
 title: "个人简介"
-excerpt: "晏梦懿，山东大学人工智能学院。研究数据价值度量与大模型后训练、数据智能体、结构化数据问答、数据质量与实体解析。"
+excerpt: "晏梦懿，山东大学人工智能学院。研究数据价值度量与大模型后训练、数据智能体、结构化数据问答、数据质量与实体解析、以数据为中心的机器人学习。"
 author_profile: true
 lang: zh
 ---
@@ -48,6 +48,12 @@ lang: zh
 研究多源数据融合中的实体一致性问题，结合实体解析、数据清洗与关系增强，使不同来源的记录在信息缺失或相互冲突的情况下仍能准确、一致地描述同一实体。
 
 <p class="research-refs" markdown="span"><span>[GIDCL](https://doi.org/10.1145/3698811) (SIGMOD 2025)</span><span>[PUER](https://aclanthology.org/2025.findings-emnlp.1336/) (EMNLP 2025 Findings)</span><span>[FUSER](https://doi.org/10.1007/s11704-025-41143-4) (FCS 2025)</span><span>[元组拆分](https://doi.org/10.1145/3626763) (SIGMOD 2024)</span><span>[关系增强](https://doi.org/10.14778/3681954.3681987) (VLDB 2024)</span><span>[UDAEB](/files/Conference/UEADB_BigData.pdf) (IEEE Big Data 2024)</span></p>
+
+### 以数据为中心的机器人学习
+
+面向机械臂操作，探索视觉–语言–动作（VLA）模型的数据规模效应，重点关注示范轨迹的数量、质量与多样性对模型泛化能力的影响。在太空抓取仿真中，研究自由漂浮目标的稳定捕获，以及机械臂与基座耦合运动的物理建模。
+
+<p class="research-refs" markdown="span"><span>[CoMo-WM](https://arxiv.org/abs/2612.14830)（预印本，2026）</span><span>[AstroBench](https://arxiv.org/abs/2611.37278)（预印本，2026）</span></p>
 
 # 最新动态
 

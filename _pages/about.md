@@ -2,7 +2,7 @@
 permalink: /
 title: "About Me"
 lang: en
-excerpt: "Mengyi Yan, Shandong University. Data valuation, LLM post-training, structured data question answering, data agents, and data quality."
+excerpt: "Mengyi Yan, Shandong University. Data valuation, LLM post-training, structured data question answering, data agents, data quality, and data-centric robot learning."
 author_profile: true
 redirect_from: 
   - /about/
@@ -51,6 +51,12 @@ This research links natural language questions to the semantics of tables, relat
 My research on data quality centers on building a consistent view of real-world entities across heterogeneous data sources. It brings together entity resolution, data cleaning, and enrichment to reconcile incomplete or conflicting records.
 
 <p class="research-refs" markdown="span"><span>[GIDCL](https://doi.org/10.1145/3698811) (SIGMOD 2025)</span><span>[PUER](https://aclanthology.org/2025.findings-emnlp.1336/) (EMNLP 2025 Findings)</span><span>[FUSER](https://doi.org/10.1007/s11704-025-41143-4) (FCS 2025)</span><span>[Tuple Splitting](https://doi.org/10.1145/3626763) (SIGMOD 2024)</span><span>[Relation Enrichment](https://doi.org/10.14778/3681954.3681987) (VLDB 2024)</span><span>[UDAEB](/files/Conference/UEADB_BigData.pdf) (IEEE Big Data 2024)</span></p>
+
+### Data-Centric Robot Learning
+
+This work explores data scaling for vision-language-action (VLA) models in robotic manipulation, focusing on how the quantity, quality, and diversity of demonstrations affect generalization. In simulations of robotic capture in space, we study stable grasping of free-floating objects and develop physics-informed world models of arm–base dynamics.
+
+<p class="research-refs" markdown="span"><span>[CoMo-WM](https://arxiv.org/abs/2612.14830) (arXiv 2026)</span><span>[AstroBench](https://arxiv.org/abs/2611.37278) (arXiv 2026)</span></p>
 
 # News
 
